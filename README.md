@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Norah+%F0%9F%91%8B;Welcome+to+my+GitHub!;I+build+intelligent+solutions+with+AI" alt="Typing SVG" />
+  </a>
+</p>
 
 ### AI Engineer | LLMs | Machine Learning | Data Analysis | Full-Stack Development
 
