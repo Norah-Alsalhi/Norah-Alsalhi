@@ -1,7 +1,5 @@
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=500&size=30&duration=3500&pause=1200&color=2B2B2B&background=E9E7E3&center=true&vCenter=true&width=700&height=70&lines=Hi,+I'm+Norah+Alsalhi;Turning+ideas+into+intelligent+systems;Where+AI+meets+full-stack+engineering;Building+what+comes+next" alt="Typing SVG" />
-  </a>
+  <img src="./typing.svg" alt="Hi, I'm Norah Alsalhi" />
 </p>
 
 ### AI Engineer | LLMs | Machine Learning | Data Analysis | Full-Stack Development
