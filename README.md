@@ -2,9 +2,6 @@
   <img src="./typing (1).svg" alt="Hi, I'm Norah Alsalhi" />
 </p>
 
-### AI Engineer | LLMs | Machine Learning | Data Analysis | Full-Stack Development
-
----
 
 ## About Me
 
