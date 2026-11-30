@@ -37,7 +37,7 @@ Full-Stack Developer & AI Engineer passionate about building intelligent, scalab
 
 ---
 
-## Let's Connect
+## Contact Information
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/norah-alsalhi-67575b270/)
 [![Gmail](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Nourah99Alsalhi@gmail.com)
