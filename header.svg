@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="90" viewBox="0 0 800 90">
+  <style>
+    .hi { fill: #2A2A2C; }
+    .name { fill: #8C7E68; }
+    .caret { fill: #B7AA94; animation: blink 1s step-end 2.4s infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-color-scheme: dark) {
+      .hi { fill: #E9E6E0; }
+      .name { fill: #B7AA94; }
+    }
+  </style>
+  <defs>
+    <clipPath id="reveal">
+      <rect x="170" y="0" width="0" height="90">
+        <animate attributeName="width" values="0.0;21.9;43.8;65.7;87.6;109.5;131.4;153.3;175.2;197.1;219.0;241.0;262.9;284.8;306.7;328.6;350.5;372.4;394.3;416.2;438.1;460.0" dur="2.2s" begin="0.3s" calcMode="discrete" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <text x="170" y="58" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="40" textLength="460" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal)"><tspan class="hi">Hi, I'm&#160;</tspan><tspan class="name">Norah Alsalhi</tspan></text>
+  <rect class="caret" x="174" y="24" width="2" height="44">
+    <animate attributeName="x" values="174.0;195.9;217.8;239.7;261.6;283.5;305.4;327.3;349.2;371.1;393.0;415.0;436.9;458.8;480.7;502.6;524.5;546.4;568.3;590.2;612.1;634.0" dur="2.2s" begin="0.3s" calcMode="discrete" fill="freeze"/>
+  </rect>
+</svg>
