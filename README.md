@@ -16,15 +16,10 @@ Full-Stack Developer & AI Engineer passionate about building intelligent, scalab
 </p>
 ## Skills
  
-**Languages**
- 
 ![Python](https://img.shields.io/badge/Python-2B2622?style=flat-square&logo=python&logoColor=D4B483)
 ![TypeScript](https://img.shields.io/badge/TypeScript-2B2622?style=flat-square&logo=typescript&logoColor=D4B483)
 ![JavaScript](https://img.shields.io/badge/JavaScript-2B2622?style=flat-square&logo=javascript&logoColor=D4B483)
 ![SQL](https://img.shields.io/badge/SQL-2B2622?style=flat-square&logo=postgresql&logoColor=D4B483)
- 
-**AI & Machine Learning**
- 
 ![PyTorch](https://img.shields.io/badge/PyTorch-2B2622?style=flat-square&logo=pytorch&logoColor=D4B483)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-2B2622?style=flat-square&logo=huggingface&logoColor=D4B483)
 ![OpenAI](https://img.shields.io/badge/OpenAI-2B2622?style=flat-square&logo=openai&logoColor=D4B483)
@@ -35,24 +30,15 @@ Full-Stack Developer & AI Engineer passionate about building intelligent, scalab
 ![NumPy](https://img.shields.io/badge/NumPy-2B2622?style=flat-square&logo=numpy&logoColor=D4B483)
 ![Pandas](https://img.shields.io/badge/Pandas-2B2622?style=flat-square&logo=pandas&logoColor=D4B483)
 ![SciPy](https://img.shields.io/badge/SciPy-2B2622?style=flat-square&logo=scipy&logoColor=D4B483)
- 
-**Backend**
- 
 ![FastAPI](https://img.shields.io/badge/FastAPI-2B2622?style=flat-square&logo=fastapi&logoColor=D4B483)
 ![NestJS](https://img.shields.io/badge/NestJS-2B2622?style=flat-square&logo=nestjs&logoColor=D4B483)
 ![Node.js](https://img.shields.io/badge/Node.js-2B2622?style=flat-square&logo=nodedotjs&logoColor=D4B483)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-2B2622?style=flat-square&logo=springboot&logoColor=D4B483)
- 
-**Frontend & Desktop**
- 
 ![Next.js](https://img.shields.io/badge/Next.js-2B2622?style=flat-square&logo=nextdotjs&logoColor=D4B483)
 ![React](https://img.shields.io/badge/React-2B2622?style=flat-square&logo=react&logoColor=D4B483)
 ![Angular](https://img.shields.io/badge/Angular-2B2622?style=flat-square&logo=angular&logoColor=D4B483)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-2B2622?style=flat-square&logo=tailwindcss&logoColor=D4B483)
 ![Electron](https://img.shields.io/badge/Electron-2B2622?style=flat-square&logo=electron&logoColor=D4B483)
- 
-**Databases**
- 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2B2622?style=flat-square&logo=postgresql&logoColor=D4B483)
 ![SQLite](https://img.shields.io/badge/SQLite-2B2622?style=flat-square&logo=sqlite&logoColor=D4B483)
 ![Redis](https://img.shields.io/badge/Redis-2B2622?style=flat-square&logo=redis&logoColor=D4B483)
