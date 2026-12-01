@@ -1,7 +1,5 @@
 <p align="center">
-  <a href="https://github.com/Norah-Alsalhi">
-    <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=500&size=34&duration=3000&pause=1200&color=2B2622&center=true&vCenter=true&width=650&lines=Hi%2C+I%27m+Norah+Alsalhi;Full-Stack+Developer;AI+Engineer;Turning+ideas+into+real-world+products" alt="Typing SVG" />
-  </a>
+  <img src="./typing.svg" alt="Hi, I'm Norah Alsalhi" />
 </p>
 <p align="center">
   <a href="https://www.linkedin.com/in/norah-alsalhi-67575b270/"><img src="https://img.shields.io/badge/LinkedIn-2A2A2C?style=flat-square&logo=linkedin&logoColor=E9E6E0" /></a>
