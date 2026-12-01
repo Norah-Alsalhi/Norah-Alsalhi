@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.svg" alt="Hi, I'm Norah Alsalhi" />
+  <img src="./header(1).svg" alt="Hi, I'm Norah Alsalhi" />
 </p>
 <p align="center">
   <a href="https://www.linkedin.com/in/norah-alsalhi-67575b270/"><img src="https://img.shields.io/badge/LinkedIn-2A2A2C?style=flat-square&logo=linkedin&logoColor=E9E6E0" /></a>
