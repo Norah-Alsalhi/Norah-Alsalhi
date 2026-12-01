@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="56" viewBox="0 0 800 56">
   <style>
     .hi { fill: #2A2A2C; }
-    .name { fill: #6B6B70; }
-    .caret { fill: #6B6B70; animation: blink 1s step-end 2.4s infinite; }
+    .name { fill: #8C7E68; }
+    .caret { fill: #8C7E68; animation: blink 1s step-end 2.4s infinite; }
     @keyframes blink { 50% { opacity: 0; } }
     @media (prefers-color-scheme: dark) {
       .hi { fill: #E9E6E0; }
-      .name { fill: #A8A8AD; }
+      .name { fill: #B7AA94; }
     }
   </style>
   <defs>
