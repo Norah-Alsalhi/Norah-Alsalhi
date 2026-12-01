@@ -14,7 +14,7 @@ Full-Stack Developer & AI Engineer passionate about building intelligent, scalab
 <p align="center">
   <img src="./divider.svg" width="100%" />
 </p>
-## Skills
+<h2>Skills</h2>
  
 ![Python](https://img.shields.io/badge/Python-2A2A2C?style=flat-square&logo=python&logoColor=E9E6E0)
 ![TypeScript](https://img.shields.io/badge/TypeScript-2A2A2C?style=flat-square&logo=typescript&logoColor=E9E6E0)
