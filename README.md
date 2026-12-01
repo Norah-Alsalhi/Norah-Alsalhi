@@ -1,43 +1,17 @@
-<p align="center">
-  <img src="./typing (1).svg" alt="Hi, I'm Norah Alsalhi" />
-</p>
+<!-- Header --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5EDE3,100:C9A87C&height=140&section=header" width="100%" /> </p> <p align="center"> <a href="https://github.com/Norah-Alsalhi"> <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=500&size=34&duration=3000&pause=1200&color=A8864F&center=true&vCenter=true&width=650&lines=Hi%2C+I%27m+Norah+Alsalhi;Full-Stack+Developer;AI+Engineer;Turning+ideas+into+real-world+products" alt="Typing SVG" /> </a> </p> <p align="center"> <a href="https://www.linkedin.com/in/norah-alsalhi-67575b270/"><img src="https://img.shields.io/badge/LinkedIn-2B2622?style=flat-square&logo=linkedin&logoColor=D4B483" /></a> <a href="mailto:Nourah99Alsalhi@gmail.com"><img src="https://img.shields.io/badge/Gmail-2B2622?style=flat-square&logo=gmail&logoColor=D4B483" /></a> <img src="https://img.shields.io/badge/Saudi%20Arabia-2B2622?style=flat-square&logo=googlemaps&logoColor=D4B483" /> <img src="https://komarev.com/ghpvc/?username=Norah-Alsalhi&style=flat-square&color=A8864F&label=Profile+views" /> </p>
+✦ About Me
 
+I'm a Full-Stack Developer & AI Engineer at Smart National Solutions, passionate about building intelligent, scalable solutions. I combine AI, machine learning, and data-driven approaches with full-stack engineering to solve complex problems and turn innovative ideas into real-world applications.
 
-## About Me
-
-Full-Stack Developer & AI Engineer passionate about building intelligent, scalable solutions. Combining AI, machine learning, and data-driven approaches with full-stack engineering to solve complex problems and turn innovative ideas into real-world applications.
-
----
-
-## Skills
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Pipecat](https://img.shields.io/badge/Pipecat-1F6FEB?style=flat-square)
-![SpeechBrain](https://img.shields.io/badge/SpeechBrain-FF6B00?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
-
----
-
-## Contact Information
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/norah-alsalhi-67575b270/)
-[![Gmail](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Nourah99Alsalhi@gmail.com)
+🔭 Currently working on: voice AI agents & intelligent web apps
+🌱 Currently learning: …
+💬 Ask me about: LLMs, speech AI, FastAPI, Next.js
+⚡ Fun fact: …
+✦ Tech Stack
+<table> <tr> <td><b>Languages</b></td> <td> <img src="https://img.shields.io/badge/Python-2B2622?style=flat-square&logo=python&logoColor=D4B483" /> <img src="https://img.shields.io/badge/TypeScript-2B2622?style=flat-square&logo=typescript&logoColor=D4B483" /> <img src="https://img.shields.io/badge/JavaScript-2B2622?style=flat-square&logo=javascript&logoColor=D4B483" /> <img src="https://img.shields.io/badge/SQL-2B2622?style=flat-square&logo=postgresql&logoColor=D4B483" /> </td> </tr> <tr> <td><b>AI & ML</b></td> <td> <img src="https://img.shields.io/badge/PyTorch-2B2622?style=flat-square&logo=pytorch&logoColor=D4B483" /> <img src="https://img.shields.io/badge/Hugging%20Face-2B2622?style=flat-square&logo=huggingface&logoColor=D4B483" /> <img src="https://img.shields.io/badge/OpenAI-2B2622?style=flat-square&logo=openai&logoColor=D4B483" /> <img src="https://img.shields.io/badge/scikit--learn-2B2622?style=flat-square&logo=scikitlearn&logoColor=D4B483" /> <img src="https://img.shields.io/badge/Pipecat-2B2622?style=flat-square" /> <img src="https://img.shields.io/badge/SpeechBrain-2B2622?style=flat-square" /> </td> </tr> <tr> <td><b>Data</b></td> <td> <img src="https://img.shields.io/badge/NumPy-2B2622?style=flat-square&logo=numpy&logoColor=D4B483" /> <img src="https://img.shields.io/badge/Pandas-2B2622?style=flat-square&logo=pandas&logoColor=D4B483" /> <img src="https://img.shields.io/badge/SciPy-2B2622?style=flat-square&logo=scipy&logoColor=D4B483" /> </td> </tr> <tr> <td><b>Backend</b></td> <td> <img src="https://img.shields.io/badge/FastAPI-2B2622?style=flat-square&logo=fastapi&logoColor=D4B483" /> <img src="https://img.shields.io/badge/NestJS-2B2622?style=flat-square&logo=nestjs&logoColor=D4B483" /> <img src="https://img.shields.io/badge/Node.js-2B2622?style=flat-square&logo=nodedotjs&logoColor=D4B483" /> </td> </tr> <tr> <td><b>Frontend & Desktop</b></td> <td> <img src="https://img.shields.io/badge/Next.js-2B2622?style=flat-square&logo=nextdotjs&logoColor=D4B483" /> <img src="https://img.shields.io/badge/React-2B2622?style=flat-square&logo=react&logoColor=D4B483" /> <img src="https://img.shields.io/badge/Tailwind%20CSS-2B2622?style=flat-square&logo=tailwindcss&logoColor=D4B483" /> <img src="https://img.shields.io/badge/Electron-2B2622?style=flat-square&logo=electron&logoColor=D4B483" /> </td> </tr> <tr> <td><b>Databases</b></td> <td> <img src="https://img.shields.io/badge/PostgreSQL-2B2622?style=flat-square&logo=postgresql&logoColor=D4B483" /> <img src="https://img.shields.io/badge/SQLite-2B2622?style=flat-square&logo=sqlite&logoColor=D4B483" /> <img src="https://img.shields.io/badge/Redis-2B2622?style=flat-square&logo=redis&logoColor=D4B483" /> </td> </tr> </table>
+✦ Featured Projects
+Project	Description	Stack
+Project One	One line about what it does and why it matters	Python · FastAPI · Pipecat
+Project Two	One line about what it does and why it matters	Next.js · NestJS · PostgreSQL
+✦ GitHub Stats
+<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=Norah-Alsalhi&show_icons=true&hide_border=true&bg_color=F5EDE3&title_color=A8864F&icon_color=A8864F&text_color=2B2622&count_private=true" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Norah-Alsalhi&layout=compact&hide_border=true&bg_color=F5EDE3&title_color=A8864F&text_color=2B2622" /> </p> <!-- Footer --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9A87C,100:F5EDE3&height=100&section=footer" width="100%" /> </p>
