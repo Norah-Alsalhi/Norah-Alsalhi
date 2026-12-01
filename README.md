@@ -11,8 +11,9 @@
  
 Full-Stack Developer & AI Engineer passionate about building intelligent, scalable solutions. Combining AI, machine learning, and data-driven approaches with full-stack engineering to solve complex problems and turn innovative ideas into real-world applications.
  
----
- 
+<p align="center">
+  <img src="./divider.svg" width="100%" />
+</p>
 ## Skills
  
 **Languages**
