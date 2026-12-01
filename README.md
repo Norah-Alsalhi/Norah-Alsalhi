@@ -1,6 +1,11 @@
 <p align="center">
   <img src="./typing (1).svg" alt="Hi, I'm Norah Alsalhi" />
 </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/norah-alsalhi-67575b270/"><img src="https://img.shields.io/badge/LinkedIn-2B2622?style=flat-square&logo=linkedin&logoColor=D4B483" /></a>
+  <a href="mailto:Nourah99Alsalhi@gmail.com"><img src="https://img.shields.io/badge/Gmail-2B2622?style=flat-square&logo=gmail&logoColor=D4B483" /></a>
+  <img src="https://img.shields.io/badge/Saudi%20Arabia-2B2622?style=flat-square&logo=googlemaps&logoColor=D4B483" />
+</p>
  
 ## About Me
  
@@ -33,11 +38,4 @@ Full-Stack Developer & AI Engineer passionate about building intelligent, scalab
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
- 
----
- 
-## Contact Information
- 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/norah-alsalhi-67575b270/)
-[![Gmail](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Nourah99Alsalhi@gmail.com)
  
