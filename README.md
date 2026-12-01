@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./typing (1).svg" alt="Hi, I'm Norah Alsalhi" />
+  <img src="./header.svg" alt="Hi, I'm Norah Alsalhi" />
 </p>
 <p align="center">
-  <a href="https://www.linkedin.com/in/norah-alsalhi-67575b270/"><img src="https://img.shields.io/badge/LinkedIn-2B2622?style=flat-square&logo=linkedin&logoColor=D4B483" /></a>
-  <a href="mailto:Nourah99Alsalhi@gmail.com"><img src="https://img.shields.io/badge/Gmail-2B2622?style=flat-square&logo=gmail&logoColor=D4B483" /></a>
-  <img src="https://img.shields.io/badge/Saudi%20Arabia-2B2622?style=flat-square&logo=googlemaps&logoColor=D4B483" />
+  <a href="https://www.linkedin.com/in/norah-alsalhi-67575b270/"><img src="https://img.shields.io/badge/LinkedIn-2A2A2C?style=flat-square&logo=linkedin&logoColor=B7AA94" /></a>
+  <a href="mailto:Nourah99Alsalhi@gmail.com"><img src="https://img.shields.io/badge/Gmail-2A2A2C?style=flat-square&logo=gmail&logoColor=B7AA94" /></a>
+  <img src="https://img.shields.io/badge/Saudi%20Arabia-2A2A2C?style=flat-square&logo=googlemaps&logoColor=B7AA94" />
 </p>
  
 ## About Me
@@ -16,30 +16,30 @@ Full-Stack Developer & AI Engineer passionate about building intelligent, scalab
 </p>
 ## Skills
  
-![Python](https://img.shields.io/badge/Python-2B2622?style=flat-square&logo=python&logoColor=D4B483)
-![TypeScript](https://img.shields.io/badge/TypeScript-2B2622?style=flat-square&logo=typescript&logoColor=D4B483)
-![JavaScript](https://img.shields.io/badge/JavaScript-2B2622?style=flat-square&logo=javascript&logoColor=D4B483)
-![SQL](https://img.shields.io/badge/SQL-2B2622?style=flat-square&logo=postgresql&logoColor=D4B483)
-![PyTorch](https://img.shields.io/badge/PyTorch-2B2622?style=flat-square&logo=pytorch&logoColor=D4B483)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-2B2622?style=flat-square&logo=huggingface&logoColor=D4B483)
-![OpenAI](https://img.shields.io/badge/OpenAI-2B2622?style=flat-square&logo=openai&logoColor=D4B483)
-![Gemini](https://img.shields.io/badge/Gemini-2B2622?style=flat-square&logo=googlegemini&logoColor=D4B483)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-2B2622?style=flat-square&logo=scikitlearn&logoColor=D4B483)
-![Pipecat](https://img.shields.io/badge/Pipecat-2B2622?style=flat-square)
-![SpeechBrain](https://img.shields.io/badge/SpeechBrain-2B2622?style=flat-square)
-![NumPy](https://img.shields.io/badge/NumPy-2B2622?style=flat-square&logo=numpy&logoColor=D4B483)
-![Pandas](https://img.shields.io/badge/Pandas-2B2622?style=flat-square&logo=pandas&logoColor=D4B483)
-![SciPy](https://img.shields.io/badge/SciPy-2B2622?style=flat-square&logo=scipy&logoColor=D4B483)
-![FastAPI](https://img.shields.io/badge/FastAPI-2B2622?style=flat-square&logo=fastapi&logoColor=D4B483)
-![NestJS](https://img.shields.io/badge/NestJS-2B2622?style=flat-square&logo=nestjs&logoColor=D4B483)
-![Node.js](https://img.shields.io/badge/Node.js-2B2622?style=flat-square&logo=nodedotjs&logoColor=D4B483)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-2B2622?style=flat-square&logo=springboot&logoColor=D4B483)
-![Next.js](https://img.shields.io/badge/Next.js-2B2622?style=flat-square&logo=nextdotjs&logoColor=D4B483)
-![React](https://img.shields.io/badge/React-2B2622?style=flat-square&logo=react&logoColor=D4B483)
-![Angular](https://img.shields.io/badge/Angular-2B2622?style=flat-square&logo=angular&logoColor=D4B483)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-2B2622?style=flat-square&logo=tailwindcss&logoColor=D4B483)
-![Electron](https://img.shields.io/badge/Electron-2B2622?style=flat-square&logo=electron&logoColor=D4B483)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2B2622?style=flat-square&logo=postgresql&logoColor=D4B483)
-![SQLite](https://img.shields.io/badge/SQLite-2B2622?style=flat-square&logo=sqlite&logoColor=D4B483)
-![Redis](https://img.shields.io/badge/Redis-2B2622?style=flat-square&logo=redis&logoColor=D4B483)
+![Python](https://img.shields.io/badge/Python-2A2A2C?style=flat-square&logo=python&logoColor=B7AA94)
+![TypeScript](https://img.shields.io/badge/TypeScript-2A2A2C?style=flat-square&logo=typescript&logoColor=B7AA94)
+![JavaScript](https://img.shields.io/badge/JavaScript-2A2A2C?style=flat-square&logo=javascript&logoColor=B7AA94)
+![SQL](https://img.shields.io/badge/SQL-2A2A2C?style=flat-square&logo=postgresql&logoColor=B7AA94)
+![PyTorch](https://img.shields.io/badge/PyTorch-2A2A2C?style=flat-square&logo=pytorch&logoColor=B7AA94)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-2A2A2C?style=flat-square&logo=huggingface&logoColor=B7AA94)
+![OpenAI](https://img.shields.io/badge/OpenAI-2A2A2C?style=flat-square&logo=openai&logoColor=B7AA94)
+![Gemini](https://img.shields.io/badge/Gemini-2A2A2C?style=flat-square&logo=googlegemini&logoColor=B7AA94)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-2A2A2C?style=flat-square&logo=scikitlearn&logoColor=B7AA94)
+![Pipecat](https://img.shields.io/badge/Pipecat-2A2A2C?style=flat-square)
+![SpeechBrain](https://img.shields.io/badge/SpeechBrain-2A2A2C?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-2A2A2C?style=flat-square&logo=numpy&logoColor=B7AA94)
+![Pandas](https://img.shields.io/badge/Pandas-2A2A2C?style=flat-square&logo=pandas&logoColor=B7AA94)
+![SciPy](https://img.shields.io/badge/SciPy-2A2A2C?style=flat-square&logo=scipy&logoColor=B7AA94)
+![FastAPI](https://img.shields.io/badge/FastAPI-2A2A2C?style=flat-square&logo=fastapi&logoColor=B7AA94)
+![NestJS](https://img.shields.io/badge/NestJS-2A2A2C?style=flat-square&logo=nestjs&logoColor=B7AA94)
+![Node.js](https://img.shields.io/badge/Node.js-2A2A2C?style=flat-square&logo=nodedotjs&logoColor=B7AA94)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-2A2A2C?style=flat-square&logo=springboot&logoColor=B7AA94)
+![Next.js](https://img.shields.io/badge/Next.js-2A2A2C?style=flat-square&logo=nextdotjs&logoColor=B7AA94)
+![React](https://img.shields.io/badge/React-2A2A2C?style=flat-square&logo=react&logoColor=B7AA94)
+![Angular](https://img.shields.io/badge/Angular-2A2A2C?style=flat-square&logo=angular&logoColor=B7AA94)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-2A2A2C?style=flat-square&logo=tailwindcss&logoColor=B7AA94)
+![Electron](https://img.shields.io/badge/Electron-2A2A2C?style=flat-square&logo=electron&logoColor=B7AA94)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2A2A2C?style=flat-square&logo=postgresql&logoColor=B7AA94)
+![SQLite](https://img.shields.io/badge/SQLite-2A2A2C?style=flat-square&logo=sqlite&logoColor=B7AA94)
+![Redis](https://img.shields.io/badge/Redis-2A2A2C?style=flat-square&logo=redis&logoColor=B7AA94)
  
