@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="60" viewBox="0 0 800 60">
+  <defs>
+    <linearGradient id="fadeL" gradientUnits="userSpaceOnUse" x1="362" x2="10" y1="30" y2="30">
+      <stop class="ink" offset="0" stop-color="#2B2622"/>
+      <stop offset="0.6" stop-color="#A8864F" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#A8864F" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeR" gradientUnits="userSpaceOnUse" x1="438" x2="790" y1="30" y2="30">
+      <stop class="ink" offset="0" stop-color="#2B2622"/>
+      <stop offset="0.6" stop-color="#A8864F" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#A8864F" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .line { stroke-width: 1.5; stroke-dasharray: 360; stroke-dashoffset: 360; animation: draw 1.4s ease-out forwards; }
+    .net { opacity: 0; animation: fadein .8s 1s ease-out forwards; }
+    .edge { stroke: #2B2622; stroke-width: .8; stroke-opacity: .35; }
+    .node { fill: #2B2622; stroke: #A8864F; stroke-width: 1; animation: fire 2.4s ease-in-out infinite; }
+    .l0 { animation-delay: 2s; }
+    .l1 { animation-delay: 2.3s; }
+    .l2 { animation-delay: 2.6s; }
+    .pkt { fill: #A8864F; stroke: #2B2622; stroke-width: .8; opacity: 0; animation-duration: 2.4s; animation-timing-function: ease-in-out; animation-iteration-count: infinite; }
+    .pl { animation-name: flowL; }
+    .pr { animation-name: flowR; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes fadein { to { opacity: 1; } }
+    @keyframes fire { 0%,100% { fill: #2B2622; } 12% { fill: #A8864F; } 30% { fill: #2B2622; } }
+    @keyframes flowL { 0% { transform: translateX(40px); opacity: 0; } 20% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translateX(360px); opacity: 0; } }
+    @keyframes flowR { 0% { transform: translateX(440px); opacity: 0; } 15% { opacity: 1; } 80% { opacity: 1; } 100% { transform: translateX(760px); opacity: 0; } }
+    @media (prefers-color-scheme: dark) {
+      .ink { stop-color: #E9E6E0; }
+      .edge { stroke: #E9E6E0; }
+      .node { fill: #3A3A3D; }
+      @keyframes fire { 0%,100% { fill: #3A3A3D; } 12% { fill: #E9E6E0; } 30% { fill: #3A3A3D; } }
+    }
+  </style>
+
+  <line class="line" x1="362" y1="30" x2="10" y2="30" stroke="url(#fadeL)"/>
+  <line class="line" x1="438" y1="30" x2="790" y2="30" stroke="url(#fadeR)"/>
+
+  <g class="net">
+    <line class="edge" x1="370" y1="18" x2="400" y2="12"/>
+    <line class="edge" x1="370" y1="18" x2="400" y2="24"/>
+    <line class="edge" x1="370" y1="18" x2="400" y2="36"/>
+    <line class="edge" x1="370" y1="18" x2="400" y2="48"/>
+    <line class="edge" x1="370" y1="30" x2="400" y2="12"/>
+    <line class="edge" x1="370" y1="30" x2="400" y2="24"/>
+    <line class="edge" x1="370" y1="30" x2="400" y2="36"/>
+    <line class="edge" x1="370" y1="30" x2="400" y2="48"/>
+    <line class="edge" x1="370" y1="42" x2="400" y2="12"/>
+    <line class="edge" x1="370" y1="42" x2="400" y2="24"/>
+    <line class="edge" x1="370" y1="42" x2="400" y2="36"/>
+    <line class="edge" x1="370" y1="42" x2="400" y2="48"/>
+    <line class="edge" x1="400" y1="12" x2="430" y2="18"/>
+    <line class="edge" x1="400" y1="12" x2="430" y2="30"/>
+    <line class="edge" x1="400" y1="12" x2="430" y2="42"/>
+    <line class="edge" x1="400" y1="24" x2="430" y2="18"/>
+    <line class="edge" x1="400" y1="24" x2="430" y2="30"/>
+    <line class="edge" x1="400" y1="24" x2="430" y2="42"/>
+    <line class="edge" x1="400" y1="36" x2="430" y2="18"/>
+    <line class="edge" x1="400" y1="36" x2="430" y2="30"/>
+    <line class="edge" x1="400" y1="36" x2="430" y2="42"/>
+    <line class="edge" x1="400" y1="48" x2="430" y2="18"/>
+    <line class="edge" x1="400" y1="48" x2="430" y2="30"/>
+    <line class="edge" x1="400" y1="48" x2="430" y2="42"/>
+    <circle class="node l0" cx="370" cy="18" r="3.6"/>
+    <circle class="node l0" cx="370" cy="30" r="3.6"/>
+    <circle class="node l0" cx="370" cy="42" r="3.6"/>
+    <circle class="node l1" cx="400" cy="12" r="3.6"/>
+    <circle class="node l1" cx="400" cy="24" r="3.6"/>
+    <circle class="node l1" cx="400" cy="36" r="3.6"/>
+    <circle class="node l1" cx="400" cy="48" r="3.6"/>
+    <circle class="node l2" cx="430" cy="18" r="3.6"/>
+    <circle class="node l2" cx="430" cy="30" r="3.6"/>
+    <circle class="node l2" cx="430" cy="42" r="3.6"/>
+  </g>
+
+  <circle class="pkt pl" cx="0" cy="30" r="2.4" style="animation-delay:1.6s"/>
+  <circle class="pkt pr" cx="0" cy="30" r="2.4" style="animation-delay:2.2s"/>
+  <circle class="pkt pl" cx="0" cy="30" r="2.4" style="animation-delay:2.4000000000000004s"/>
+  <circle class="pkt pr" cx="0" cy="30" r="2.4" style="animation-delay:3.0s"/>
+  <circle class="pkt pl" cx="0" cy="30" r="2.4" style="animation-delay:3.2s"/>
+  <circle class="pkt pr" cx="0" cy="30" r="2.4" style="animation-delay:3.8000000000000003s"/>
+</svg>
