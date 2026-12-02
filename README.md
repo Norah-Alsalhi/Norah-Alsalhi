@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./typing-sage.svg" alt="Hi, I'm Norah Alsalhi" />
+  <img src="./header.svg" alt="Hi, I'm Norah Alsalhi" />
 </p>
 <p align="center">
   <a href="https://www.linkedin.com/in/norah-alsalhi-67575b270/"><img src="https://img.shields.io/badge/LinkedIn-2A2A2C?style=flat-square&logo=linkedin&logoColor=E9E6E0" /></a>
@@ -14,7 +14,7 @@ Full-Stack Developer & AI Engineer passionate about building intelligent, scalab
 <p align="center">
   <img src="./divider.svg" width="100%" />
 </p>
-<h2>Skills</h2>
+## Skills
  
 ![Python](https://img.shields.io/badge/Python-2A2A2C?style=flat-square&logo=python&logoColor=E9E6E0)
 ![TypeScript](https://img.shields.io/badge/TypeScript-2A2A2C?style=flat-square&logo=typescript&logoColor=E9E6E0)
